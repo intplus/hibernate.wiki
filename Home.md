@@ -54,49 +54,6 @@ hibernate\resources\schema.sql
 hibernate\resources\data.sql
 
 
-## Построение проекта
-
-mvn clean install
-в настройках струкруты проекта dao папку test пометить как папку с тестами
-Запуск проекта
-
-Способ 1
-
-java -jar target\dependency\webapp-runner.jar controller\target\controller-1.0-SNAPSHOT.war
-Способ 2
-
-В Intellij Idea создаём Run Profile типа Local Tomcat
-
- Application Server Указать установленный ранее томкат сервер 
-
- При настройке run конфигурирации нужно перейти на вкладку "Deployment" под 
- "Deploy at the server startup" нужно  жмакнуть справа зеленый +, выбрать Artifact, 
- затем "controller:war exploded"  (Можно вроде и обычный но у меня exploded)
-Ключевые endpoints
-
-Регистрация нового пользователя http://localhost:8080/register
-
-Войти в систему http://localhost:8080/login
-
-Запуск и отладка проекта из IntelliJ Idea
-
-Создайте профиль отладки
-
-Run -> Edit Configurations
-Нажмите +
-Выберите опцию из списка JAR Application
-
-Установите поля профиля
-Name: crm
-Path to JAR: spring-framework\target\dependency\webapp-runner.jar
-Program arguments: controller\target\controller-1.0-SNAPSHOT.war
-Рекомендуется для знакомства с проектом поставить breakpoints в различных методах основных классов и изучить "внутренности" программы в процессе выполнения
-Запускайте проект в режиме отладки
-
-Run -> Debug
-Выберите созданный ранее профиль crm
-Подключение к PostgreSQL из IntelliJ Idea
-
 Database Tool Window
 
 https://www.jetbrains.com/help/idea/2016.2/database-tool-window.html
