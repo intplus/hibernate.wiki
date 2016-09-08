@@ -7,9 +7,9 @@
 ## Склонируйте проект
 
 git clone https://github.com/intplus/hibernate.git
-Установка Tomcat
+## Установка Tomcat
 
-## Скачайте инсталлятор
+Скачайте инсталлятор
 
 Core http://tomcat.apache.org/download-70.cgi#7.0.70
 
