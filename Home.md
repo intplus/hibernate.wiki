@@ -51,7 +51,7 @@ hibernate\resources\database.sql
 
 hibernate\resources\schema.sql
 
-hibernate\resources\data.sql
+hibernate\resources\dataFull.sql
 
 
 Database Tool Window
