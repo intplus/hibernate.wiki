@@ -1,43 +1,21 @@
 #  Конфигурирование проекта
-dammanapov edited this page 16 days ago · 51 revisions
- Pages 26
 
-Home
-Авторизация пользователя
-Анализ продаж
-Аналитика
-Безопасность
-Задача
-Задача_другое
-История посещений
-Компания
-Компания_другое
-Контакт
-Конфигурирование проекта
-Меню
-Настройки
-Общие настройки
-Show 11 more pages…
- Add a custom sidebar
-Clone this wiki locally
+## Скачивание проекта
 
-	 Clone in Desktop
-Скачивание проекта
+Перейдите на github страничку проекта https://github.com/intplus/hibernate
 
-Перейдите на github страничку проекта https://github.com/becomejavasenior/spring-framework
+## Склонируйте проект
 
-Склонируйте проект
-
-git clone https://github.com/becomejavasenior/spring-framework.git
+git clone https://github.com/intplus/hibernate.git
 Установка Tomcat
 
-Скачайте инсталлятор
+## Скачайте инсталлятор
 
 Core http://tomcat.apache.org/download-70.cgi#7.0.70
 
 Разверните архив. При желании скопируйте в удобное для вас место на диске.
 
-Установка PostgreSQL
+## Установка PostgreSQL
 
 Скачайте инсталлятор
 
@@ -48,10 +26,8 @@ http://www.enterprisedb.com/products-services-training/pgdownload#windows
 
 Выполните предлагаемые поля. Обратите особое внимание на значение следующих свойств:
 
-db password=root
-port=5432
-После окончания установки инсталлятор предложит установить Bundle инструментов для установленной базы данных. Для данного тренинга делать этого не обязательно.
-Создание базы данных «CRM 1.0»
+db user/password=postgres/123
+port=5434
 
 Откройте программу
 
@@ -68,13 +44,14 @@ databases -> postgres
 Tools -> Query Tool
 Последовательно открывайте sql скрипты из проекта, копируйте их содержимое в окно выполнения SQL скриптов и выполняйте их (нажав клавишу F5 или кнопку с молнией)
 
-spring-framework\dao\src\main\resources\database.sql
-spring-framework\dao\src\main\resources\schema.sql
-spring-framework\dao\src\main\resources\data.sql
-spring-framework\dao\src\main\resources\patch-01_2016-04-03.sql
-spring-framework\dao\src\main\resources\patch-02_update_stage_deal.sql
 После первого файла остальные нужно выполнять не в том же самом окне. А открытом уже из новой БД
-Построение проекта
+
+hibernate\resources\database.sql
+hibernate\resources\schema.sql
+hibernate\resources\data.sql
+
+
+## Построение проекта
 
 mvn clean install
 в настройках струкруты проекта dao папку test пометить как папку с тестами
@@ -121,6 +98,6 @@ Database Tool Window
 
 https://www.jetbrains.com/help/idea/2016.2/database-tool-window.html
 
-Наш datasource описан в файлике
+datasource описан в файлике
 
-spring-framework\dao\src\main\resources\database.properties
+hibernate\resources\database.properties
