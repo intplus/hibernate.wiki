@@ -47,9 +47,11 @@ Tools -> Query Tool
 
 После первого файла остальные нужно выполнять не в том же самом окне. А открытом уже из новой БД
 
-hibernate\resources\database.sql****
-hibernate\resources\schema.sql****
-hibernate\resources\data.sql****
+hibernate\resources\database.sql
+
+hibernate\resources\schema.sql
+
+hibernate\resources\data.sql
 
 
 ## Построение проекта
