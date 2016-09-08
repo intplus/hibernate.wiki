@@ -27,6 +27,7 @@ http://www.enterprisedb.com/products-services-training/pgdownload#windows
 Выполните предлагаемые поля. Обратите особое внимание на значение следующих свойств:
 
 db user/password=postgres/123
+
 port=5434
 
 Откройте программу
